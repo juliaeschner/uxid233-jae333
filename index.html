@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Eater and Kosugi fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Eater&family=Kosugi&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    
+    <button id="myBtn">Open Help Screen</button>
+
+    <div id="myModal" class="modal">
+    
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <p>There are two ways to find your monster. You may either input your birth date, or, if you know your Zodiac sign, identify and select your Zodiac sign button. To input your birth date, use your cursor to select the date input box. You can either click "mm" to begin entering your birth date with your keyboard, or select the calendar icon to choose your birth date from a calendar. Once your birth date is in, click the "Get Monster" button to the right to display your monster. If you choose to select your Zodiac sign button, click the button and your monster will display below. When the monster displays, a song for your monster will automatically play. In the monster display box, there is a play and pause audio button where you can stop the audio from playing or resume the audio after pausing. </p>
+      </div>
+    
+    </div>
+
+
+    <h1> Which Classic Halloween Monster Are You?</h1>
+    <main class="container">
+        <h4>
+            Feeling spooky? Find out which classic Halloween monster you are based on your Zodiac sign.
+        </h4>
+
+        <br>
+
+        <form id="zodiac_form">
+             <label for="date">Select your birth date:</label>
+             <input type="date" id="date" required>
+           
+             <button id="Get_Monster"  type="submit"  aria-label="Display User's Monster">Get Monster</button>
+
+             <!-- <section id="output_area" aria-live="polite"></section> -->
+        </form>
+
+        <br>
+
+        <h4> 
+            OR, select your Zodiac sign:
+        </h4>
+
+        <div class="zodiac-grid">
+
+            <button id="aries_button"  class="zodiac-button"  type="button"  aria-label="Display Aries's Monster">Aries</button>
+            <button id="taurus_button"  class="zodiac-button"  type="button"  aria-label="Display Taurus's Monster">Taurus</button>
+            <button id="gemini_button"  class="zodiac-button"  type="button"  aria-label="Display Gemini's Monster">Gemini</button>
+            <button id="cancer_button"  class="zodiac-button"  type="button"  aria-label="Display Cancer's Monster">Cancer</button>
+            <button id="leo_button"  class="zodiac-button"  type="button"  aria-label="Display Leo's Monster">Leo</button>
+            <button id="virgo_button"  class="zodiac-button"  type="button"  aria-label="Display Virgo's Monster">Virgo</button>
+
+            <button id="libra_button"  class="zodiac-button"  type="button"  aria-label="Display Libra's Monster">Libra</button>
+            <button id="scorpio_button"  class="zodiac-button"  type="button"  aria-label="Display Scorpio's Monster">Scorpio</button>
+            <button id="sagittarius_button"  class="zodiac-button"  type="button"  aria-label="Display Sagittarius's Monster">Sagittarius</button>
+            <button id="capricorn_button"  class="zodiac-button"  type="button"  aria-label="Display Capricorn's Monster">Capricorn</button>
+            <button id="aquarius_button"  class="zodiac-button"  type="button"  aria-label="Display Aquarius's Monster">Aquarius</button>
+            <button id="pisces_button"  class="zodiac-button"  type="button"  aria-label="Display Pisces's Monster">Pisces</button>
+        </div>
+
+        <section id="output_area"  aria-live="polite"  aria-label="Selected monster card"></section>
+        
+
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
